@@ -4,9 +4,7 @@
 
 <br/>
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-0F172A?style=for-the-badge&logo=googlechrome&logoColor=5EEAD4)](https://lochanharishwar.web.app)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0F172A?style=for-the-badge&logo=linkedin&logoColor=5EEAD4)](https://www.linkedin.com/in/k-m-lochanharishwar/)
-[![Repositories](https://img.shields.io/badge/Repositories-0F172A?style=for-the-badge&logo=github&logoColor=5EEAD4)](https://github.com/lochanharishwar?tab=repositories)
+**[Portfolio](https://lochanharishwar.web.app)** &nbsp;·&nbsp; **[LinkedIn](https://www.linkedin.com/in/k-m-lochanharishwar/)** &nbsp;·&nbsp; **[Repositories](https://github.com/lochanharishwar?tab=repositories)**
 
 [Projects](#featured-work) &nbsp;·&nbsp; [Achievements](#milestones) &nbsp;·&nbsp; [Tech stack](#technical-toolkit) &nbsp;·&nbsp; [Roadmap](#2027-roadmap) &nbsp;·&nbsp; [Activity](#github-activity)
 
@@ -179,9 +177,6 @@ I enjoy building systems where models do more than respond: they plan, use tools
 <div align="center">
 
 <a href="https://github.com/lochanharishwar"><img src="https://github-readme-activity-graph.vercel.app/graph?username=lochanharishwar&amp;bg_color=111b2e&amp;color=c5d2e5&amp;line=5eead4&amp;point=60a5fa&amp;area=true&amp;hide_border=true" alt="GitHub contribution activity graph — click to view native GitHub contributions" width="100%"/></a>
-
-<a href="https://github.com/lochanharishwar"><img src="https://github-readme-stats.vercel.app/api?username=lochanharishwar&amp;show_icons=true&amp;theme=transparent&amp;hide_border=true" alt="GitHub statistics" width="48%"/></a>
-<a href="https://github.com/lochanharishwar?tab=repositories"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=lochanharishwar&amp;layout=compact&amp;theme=transparent&amp;hide_border=true" alt="Repository language breakdown" width="48%"/></a>
 
 [See GitHub's native contribution history](https://github.com/lochanharishwar#contribution-activity)
 
