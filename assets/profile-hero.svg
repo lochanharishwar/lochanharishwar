@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="292" viewBox="0 0 1000 292" role="img" aria-labelledby="title desc">
+<title id="title">K M Lochan Harishwar — Aspiring Agentic AI Engineer</title><desc id="desc">Deep navy banner with animated signal pulses traveling through a network of agent nodes.</desc>
+<defs>
+ <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#334155" stroke-opacity=".32" stroke-width="1"/></pattern>
+ <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#111B2E"/><stop offset="1" stop-color="#0B1220"/></linearGradient>
+ <linearGradient id="signal" x1="0" x2="1"><stop stop-color="#60A5FA"/><stop offset="1" stop-color="#5EEAD4"/></linearGradient>
+</defs>
+<rect x="1" y="1" width="998" height="290" rx="19" fill="url(#bg)" stroke="#334155"/>
+<rect x="1" y="1" width="998" height="290" rx="19" fill="url(#grid)"/>
+<rect x="28" y="29" width="3" height="233" rx="1.5" fill="#5EEAD4"/>
+<g font-family="Arial,Helvetica,sans-serif">
+ <circle cx="53" cy="53" r="5" fill="#5EEAD4"><animate attributeName="opacity" values="1;.35;1" dur="3s" repeatCount="indefinite"/></circle>
+ <text x="68" y="57" font-size="12" font-weight="bold" letter-spacing="2" fill="#A7F3D0">COMPUTER SCIENCE · INDIA</text>
+ <text x="48" y="116" font-size="38" font-weight="bold" fill="#F8FAFC">K M Lochan</text>
+ <text x="48" y="159" font-size="38" font-weight="bold" fill="#F8FAFC">Harishwar</text>
+ <text x="48" y="198" font-size="20" font-weight="bold" fill="#5EEAD4">Aspiring Agentic AI Engineer</text>
+ <text x="48" y="225" font-size="14" fill="#C5D2E5">Intelligent agents · Applied AI · Reliable systems</text>
+ <text x="48" y="256" font-size="12" fill="#94A3B8">B.Tech CSE / Dayananda Sagar University</text>
+</g>
+<g fill="none" stroke="#42617C" stroke-width="1.6">
+ <path d="M603 145H665L715 82H795L851 145H923"/>
+ <path d="M665 145L715 209H795L851 145"/>
+ <path d="M715 82V209M795 82V209M715 82L795 209M715 209L795 82" stroke-opacity=".55"/>
+</g>
+<path d="M603 145H665L715 82H795L851 145H923" fill="none" stroke="url(#signal)" stroke-width="2.5" stroke-dasharray="12 240" stroke-linecap="round"><animate attributeName="stroke-dashoffset" values="0;-252" dur="4s" repeatCount="indefinite"/></path>
+<path d="M603 145H665L715 209H795L851 145H923" fill="none" stroke="#5EEAD4" stroke-opacity=".75" stroke-width="2" stroke-dasharray="8 260"><animate attributeName="stroke-dashoffset" values="0;-268" dur="5s" repeatCount="indefinite"/></path>
+<g fill="#101C31" stroke="#5EEAD4" stroke-width="1.8">
+<circle cx="603" cy="145" r="12"/><circle cx="665" cy="145" r="7"/><circle cx="715" cy="82" r="9"/><circle cx="715" cy="209" r="9"/><circle cx="795" cy="82" r="9"/><circle cx="795" cy="209" r="9"/><circle cx="851" cy="145" r="7"/><circle cx="923" cy="145" r="12"/>
+</g>
+<g fill="#5EEAD4"><circle cx="603" cy="145" r="4"/><circle cx="923" cy="145" r="4"/><circle cx="755" cy="145" r="21" fill="#5EEAD4" fill-opacity=".11"/><circle cx="755" cy="145" r="11" fill="#5EEAD4"><animate attributeName="opacity" values=".65;1;.65" dur="3s" repeatCount="indefinite"/></circle><circle cx="755" cy="145" r="25" fill="none" stroke="#5EEAD4" stroke-opacity=".45"><animate attributeName="r" values="23;34;23" dur="3s" repeatCount="indefinite"/><animate attributeName="opacity" values=".8;.15;.8" dur="3s" repeatCount="indefinite"/></circle></g>
+<g font-family="Arial,Helvetica,sans-serif" font-size="10" font-weight="bold" fill="#A9BCE0" text-anchor="middle" letter-spacing="1"><text x="603" y="174">INTENT</text><text x="755" y="50">ORCHESTRATION</text><text x="923" y="174">ACTION</text><text x="755" y="252">PLAN / TOOL / EVALUATE</text></g>
+</svg>
