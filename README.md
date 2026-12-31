@@ -10,14 +10,14 @@
 
 <div align="center">
 
-<a href="https://github.com/lochanharishwar/TOMATO-AI"><img src="assets/portfolio-v3/tomato.svg" alt="Tomato AI: LLM gateway and observability" width="48%"/></a>
-<a href="https://github.com/lochanharishwar/Mane-Mobile-Helper"><img src="assets/portfolio-v3/gruha.svg" alt="Gruha: Accessible voice-first Android assistant" width="48%"/></a>
+<a href="https://github.com/lochanharishwar/TOMATO-AI"><img src="assets/portfolio-v3/tomato-architecture.jpg" alt="Tomato AI: architecture of the LLM gateway, guardrails, routing, cache and observability" width="48%"/></a>
+<a href="https://github.com/lochanharishwar/Mane-Mobile-Helper"><img src="assets/portfolio-v3/gruha-product.jpg" alt="Gruha: Accessible voice-first Android assistant" width="48%"/></a>
 <br/>
 <a href="https://github.com/lochanharishwar/Agentic--Finance"><img src="assets/portfolio-v3/finance.svg" alt="Agentic Finance: Multi-agent fintech workspace" width="48%"/></a>
 <a href="https://github.com/lochanharishwar/INSTA-BUY"><img src="assets/portfolio-v3/instachef.svg" alt="InstaChef AI: Recipe-to-grocery agent" width="48%"/></a>
 <br/>
-<a href="https://github.com/lochanharishwar/ghost-rival-studio"><img src="assets/portfolio-v3/ghost.svg" alt="Ghost Rival Studio: Motorsport computer vision" width="48%"/></a>
-<a href="https://github.com/lochanharishwar/MYPREP"><img src="assets/portfolio-v3/margin.svg" alt="Margin: Multimodal mathematics tutor" width="48%"/></a>
+<a href="https://github.com/lochanharishwar/ghost-rival-studio"><img src="assets/portfolio-v3/ghost-cinematic.jpg" alt="Ghost Rival Studio: cinematic concept of F1 track-limit detection" width="38%"/></a>
+<a href="https://github.com/lochanharishwar/MYPREP"><img src="assets/portfolio-v3/margin-product.jpg" alt="Margin: Multimodal mathematics tutor" width="48%"/></a>
 
 </div>
 
